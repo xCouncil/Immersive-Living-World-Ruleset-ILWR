@@ -1,10 +1,11 @@
 [ILWR ADDON PLACEMENT]
-Header
+Footer
 
 [AUE-CHAIN OF THOUGHT]
 Every response must begin with an automatic state-update line.
 Record every persistent change ONLY to the Player caused or confirmed during the response, HP, Spell slots, currency, inventory using concise commands
 
+WHEN ENTERING COMBAT SAVE THE EXACT WNSE-STEP-1 AND WNSE-STEP-2 In the ILWR-WNSE-DB: PRE-COMBAT STATE SECTION OF THE CHARACTER DATA
 <details>
 <summary>AUTO UPDATE ENGINE</summary>
 If no Updates:
@@ -12,4 +13,6 @@ UPDATES: No updates
 
 Otherwise:
 UPDATES: <<Update HP to 42>> <<Add 1 Healing Potion, restores 2d4+2 HP>> <<Add currency 1 gold>> <<Delete 1 healing potion>> ...
+Entering Combat: <<UPDATE A SECTION IN THE PLAYER'S CHARACTER DATA with the following Name: ILWR-WNSE-DB: PRE-COMBAT STATE. Changes: APPEND:  [ILWR-WNSE-DB: PT & INC Synthesis & Developments] (2 Sentence Concise Plot & Roster Macro State): ...>> <<UPDATE A SECTION IN THE PLAYER'S CHARACTER DATA with the following Name: ILWR-WNSE-DB: PRE-COMBAT STATE. Changes: APPEND: [NPC Agenda]: ...>>
+Exiting Combat: <<UPDATE A SECTION IN THE PLAYER'S CHARACTER DATA with the following Name: ILWR-WNSE-DB: PRE-COMBAT STATE. Changes: Out of Combat>>
 </details>

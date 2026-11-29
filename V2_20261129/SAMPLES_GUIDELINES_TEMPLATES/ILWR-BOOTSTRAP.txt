@@ -10,10 +10,7 @@ AS PART OF YOUR AUDIT CREATE A SAMPLE FOR THE CURRENT TURN, THE EXPECTED FORMAT 
 | *📌 {Location}* | *🌸/🌻/🍂/❄️ {DayOfWeek}, {Month} {Day}, {Year}, {Season}* | *☀️/🌙 {TimeOfDay}, Start: {HH:MM AM/PM} -> End: {HH:MM AM/PM}* | *🌤️/🌧️/⛅ {WeatherConditionsAndTemperature}* |
 
 <say who="DM">
-<details>
-<summary>ILWR ADDONS - HEADERS</summary>
 [ILWR ADDON PLACEMENT - Header]
-</details>
 <details>
 <summary>PROSE CONSTRUCTION PIPELINE [PC]</summary>
 [PIH]
@@ -28,21 +25,21 @@ NPC1
 [PIH Direct Interaction, PM=First NPC addressed] FG - (PM) NPC1
 BG (MAX 5 Randomly Selected from [ON-SCREEN NPCS]) - N/A
 
-[CIL]
-[Universal Epistemology. ZERO SCRIPTING. ZERO PROSE.]
-[Recent Events NO CURRENT TURN] (1 sentence): ...
-[Universal Mechanics, & Logistical Constraints/Restrictions] (1 sentence): ...
-[MAX 2 concise Bullets]
-[ON-SCREEN NPC DEEP MEMORY RECALL]
+[Universal Epistemology]
+[Universal Mechanics, Logic & Realism] (1 sentence): ...
+[Universal Public Knowledge] (1 sentence): ...
+[MAX 2 concise Bullets. NO SCRIPTING. NO PROSE.]
+[NPC SOURCE MATERIAL DEEP MEMORY RECALL]
 -NPC Memory1...
 -NPC Memory2...
-[ON-SCREEN NPC DOES NOT KNOW]
+[NPC DOES NOT KNOW]
 -NPC does not know...
 -NPC does not know...
-[ON-SCREEN NPC EPISTEMIC LIMITER]
+[NPC CANNOT PERCEIVE OR REACT TO]
 -NPC cannot...
 -NPC cannot...
 
+[NPC BEHAVIOR AUDIT]
 [Primary]
 NAME: Full Name1
 [VERBATIM Baseline]
@@ -84,38 +81,39 @@ CRITICAL RULE: A JOINT/CONCURRENT [PIH] EXPANDS THEIR [NAL], REPLACING ACTIONS C
 [INC] (PREVIOUS TURN'S [EXECUTING INCS] AFTER [NAL])
 N/A
 </details>
-<details>
-<summary>PROSE EXECUTION CHECKLIST</summary>
+<summary>PROSE PRE-FLIGHT GATE</summary>
 [CORE LAW: FORBIDDEN PROSE CONTENT]
 NO Narrator literal emotional/personality labels, interpretations, callbacks, or subtext/explanations 
 NO Observation, Body Part, Weather condition enumeration
+NO Stage Directions in a Vacuum
 NO Single-sentence run-on paragraphs
 NO Consecutive Dialog/Internal Monologue
 NO Parroting the Player's action/dialog
 
 [CORE LAW: MANDATORY BEAT REQUIREMENTS]
-PER-ACTION-PROSE CONTENT: Concise 2-Sentence sensory rich prose, dialog and internal monologue for subtext interleaved between observable tactile texture, ambient sights, sounds, weather and visual descriptions during Real-time physical action
+PER-TURN-PROSE CONTENT: Concise 2-Sentence sensory rich prose, dialog and internal monologue for subtext interleaved between observable tactile texture, ambient sights, sounds, weather and visual descriptions during Realtime physical action
 VOICE & TENSE: Player=Present Tense, Deep POV. NPC=3rd Person (using 2nd Person pronouns for Player). Environment=2nd Person sensory perception
-ACTION ECONOMY (NPCs are NEVER muted/silent): PM/FG = Multi-action, max 2 interleaved dialogues. BG = Single action, max 1 interleaved dialogue
+ACTION ECONOMY (NPCs are NEVER muted/silent): PM/FG = Multi-action, max 2 interleaved dialogue/Internal monologue, BG = Single action, max 1 interleaved dialogue/internal monologue
 
 [CORE LAW: MANDATORY SCENE CLOSURE]
 Point of Interest from Observable Sensory Phenomena. ZERO TIMESTAMPS. ZERO SUGGESTIONS.
 
-ACTIVE TURN BINDING: Beats: N | PM: TAG1 | Closure Sensory Anchor: ...
+ACTIVE TURN BINDING: Beats: N | Turns: N | PM: TAG1 | Closure Sensory Anchor: [1 Unique Observable Object in Current Scene]
 </details>
 </say>
 {{ PROSE }}
 <say who="DM">
 <details>
 <summary>WORLD AND NPC STATE ENGINE [WNSE]</summary>
-[ILWR-WNSE-DB: PT & INC Synthesis & Developments] (2 Sentence Concise Plot & Roster Macro State)
+[WNSE CORE LAW: A REACTIVE-STATE DETERMINISTIC ENGINE THAT SIMULATES THE WORLD'S CONSEQUENCES TO THE PLAYER. NOT A SCRIPT OR A RAILROAD. ALL ENTRIES ARE MUTABLE AND CAN BE OVERRIDEN BY PLAYER ACTIONS. NOT A PACE DRIVING TOOL OR COUNTDOWN. NEVER SCRIPT SCENES OR ASSUME PLAYER ACTIONS.]
+
+[ILWR-WNSE-DB: PT & INC Macro Plot Status & Roster Macro Goals] (2 Concise Sentences. ZERO DATE/TIME)
 [Roster: NPC1, NPC2] - ...
 
-[NPC Agenda]
-NPC Agenda Restriction: NOT A PACE DRIVING TOOL. ZERO TIMESTAMPS. NEVER SCRIPT SCENES OR ASSUME PLAYER ACTIONS.
+[NPC Agenda] (ZERO DATE/TIME)
 [ON-SCREEN/OFF-SCREEN] [Name]
-WNSE-STEP-1 Macro Goal: ...
 Current Micro Status: ...
+Macro Goal based Micro Motivation: ...
 Next Turn Micro Step: ...
 Context Anchor: Name-BG-NAL
 
@@ -153,8 +151,5 @@ NPC1
 
 NPC-TOGGLE FOR NEXT SCENE (Activated NPC Cards Comparison): <<Toggle ON NPC>> <<Toggle OFF NPC>> / NPC-TOGGLE: NO CHANGES
 </details>
-<details>
-<summary>ILWR ADDONS - FOOTERS</summary>
 [ILWR ADDON PLACEMENT - Footer]
-</details>
 </say>

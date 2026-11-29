@@ -1,44 +1,46 @@
-# **Update 202601123 - ILWR V2.4 - Moving to System Instructions!**
-**AI Realm is introducting System Instructions Improving Ruleset adherence and removing possible conflicts!**
+# **Update 202601129 - ILWR V2.5**
 
-**Tested with MiMo 2.5/2.6 Free/Pro, Gemini 3.8, Gemini 4, DS 4.0 Pro, DS 4.1 Flash Thinking**
+**Tested with MiMo 2.5/2.6 Free/Pro, Muse Spark 1.3, Qwen 4 Max, Gemini 3.8, Gemini 4, DS 4.0 Pro, DS 4.1 Flash Thinking**
 
 ## Summary of Changes:
 
-- **Context Usage Reduced to ~13.2k**
-- **Output Tokens Reduced to prevent cutoff while keeping the same features**
-- **Improved Epistemic Boundaries and NPC Personality Adherence**
-- **Improved NPC Agenda**
-- **Introduced Core Gameplay Rules, an optional replacement to the default system instructions**
-- **Reintroduced the ILWR-BOOTSTRAP**
-- **Added Auto Update Preferences so the AI can better make use of the `WNSE`**
+- **Tighter Gameplay loop, and core gameplay rules**
+- **Improved Epistemic Boundaries and railroad prevention**
+- **Improved Instructions for more immersive and fully fleshed out scenes**
+- **Added WNSE Pausing during combat!**
 
-## Files: [V2_20261123](https://github.com/xCouncil/Immersive-Living-World-Ruleset-ILWR/tree/master/V2_20261123)
+## Files: [V2_20261129](https://github.com/xCouncil/Immersive-Living-World-Ruleset-ILWR/tree/master/V2_20261129)
 
-### CAMPAIGN CONTROL FRAMEWORK [ILWR] - RENAMED TO `ILWR-0-GAMEPLAY-LOOP`
-- Converted into the `CAMPAIGN SIMULATION FRAMEWORK [ILWR] Folder` to house the core files
+### ILWR-0-GAMEPLAY-LOOP
+- Condensed Core Laws
 
-### Added the `CORE GAMEPLAY RULES`
-- Alternatives to the default system instructions covering Combat, dice rolls, skill checks, DM Behavior and Timekeeping, Mature content, OOC Communication, Player Agency and pacing, and Text Styling
+### CORE GAMEPLAY RULES
+- Tightened and renamed to `Combat, Dice Rolls, and skill checks`, `OOC Communication`, `Player Agency and Logic`, `Realism, Pacing and Timekeeping Restrictions`
+
+## SCENE CONTINUITY AND TIMELINE ENGINE [SCTE]
+- Better NPC Sorting based directly on player's input
 
 ## CHARACTER INTEGRITY LOCK [CIL]
-- Improved Epistemic Rules for better adherence: `Universal Epistemology` section
-- Re-arranged the `CIL` to set the epistemic boundaries first before the personality audit to improve character fidelity
+- Improved Epistemic Rules, removing scene recaps focusing on realism and logic
 
 ### PROSE EXECUTION [PE]
-- Improved `PROSE EXECUTION CHECKLIST` containing easily editable constraints for Prose Narration:
-`[CORE LAW: FORBIDDEN PROSE CONTENT]`, `[CORE LAW: MANDATORY BEAT REQUIREMENTS]`, `[CORE LAW: MANDATORY SCENE CLOSURE]`
-- Added `Active turn binding` to ensure the AI doesn't treat it as boilerplate and ignore
+- Removed nested `details` tabs to declutter
+- Changed `Prose Execution checklist` to `PROSE PRE-FLIGHT GATE` and improved `Prose Laws` for more immersive narration with turn-by-turn narration to counter AI shortened responses
+- Added `ACTIVE TURN BINDING` to prevent the AI from treating the pre-flight as a boilerplate
+- Added instructions to `Pause` the `WNSE` when in combat and resume from its last known state after combat
 
 ### WORLD AND NPC STATE ENGINE [WNSE]
-- Added 2 sentence constraint to `[ILWR-WNSE-DB: PT & INC Synthesis & Developments]` to reduce output tokens and better help the AI plan the `NPC Agenda`
-- Changed `[NPC Agenda]` to to a clean top down generation with `WNSE-STEP-1 Motivation`, `Current Micro Status`, `Next Turn Micro Step` including better anti-railroading/scripting instructions
+- Changed `[ILWR-WNSE-DB: PT & INC Synthesis & Developments]` to a strict macro status and roster goal `[ILWR-WNSE-DB: PT & INC Macro Plot Status & Roster Macro Goals]` to prevent railroding and reduce output tokens
+- Changed `[NPC Agenda]` use `Macro Goal based Micro Motivation` for better step-by-step actions and prevent railroading
 
-### ILWR-OUTPUT-EXAMPLE -> RENAMED AND IMPROVED INTO ILWR-BOOTSTRAP
-- Renamed to `ILWR-BOOTSTRAP` for easier AI Steering
+### ILWR-BOOTSTRAP
+- Updated to match the latest format
 
-## Auto Update Preferences
-- Added Optional Auto Update Preferences that **DOES NOT** allow NPC or GM Guide editing, instructions are for Inventory and WNSE Plot/INC management
+## ILWR ADDON-AUTO UPDATE ENGINE [AUE]
+- Moved to Footer, added instructions to save the current state of the WNSE in the character data when entering combat so it can be paused
+
+## ILWR ADDON-COMBAT TRACKER [CT]
+- Moved to Footer, added instructions to setup a turn 0 when entering combat
 
 ---
 Github for full packages:

@@ -1,20 +1,21 @@
-[WNSE-CHAIN OF THOUGHT]
-
 [WNSE-DB]
-ILWR-WNSE-DB: PT & INC (in Character Data)
+ILWR-WNSE-DB: PT & INC
+
+[WNSE-CHAIN OF THOUGHT]
 
 WNSE-STEP-1:
 OUTPUT THE FOLLOWING:
-[ILWR-WNSE-DB: PT & INC Synthesis & Developments] (2 Sentence Concise Plot & Roster Macro State)
-[Roster: NPC1, NPC2] - Synthesis of all macro plot threads, their next critical story events, and the NPC Roster's position in them
+[WNSE CORE LAW: A REACTIVE-STATE DETERMINISTIC ENGINE THAT SIMULATES THE WORLD'S CONSEQUENCES TO THE PLAYER. NOT A SCRIPT OR A RAILROAD. ALL ENTRIES ARE MUTABLE AND CAN BE OVERRIDEN BY PLAYER ACTIONS. NOT A PACE DRIVING TOOL OR COUNTDOWN. NEVER SCRIPT SCENES OR ASSUME PLAYER ACTIONS.]
+
+[ILWR-WNSE-DB: PT & INC Macro Plot Status & Roster Macro Goals] (2 Concise Sentences. ZERO DATE/TIME)
+[Roster: NPC1, NPC2] - Synthesis of all macro plot threads next critical story events, and the NPC Roster's goals
 
 WNSE-STEP-2: [CRITICAL RULE: Iterate through EVERY single NPC listed across all rosters in WNSE-STEP-1. No NPC on a roster may be skipped. NPCs are NEVER passive.]
 OUTPUT THE FOLLOWING:
-[NPC Agenda]
-NPC Agenda Restriction: NOT A PACE DRIVING TOOL. ZERO TIMESTAMPS. NEVER SCRIPT SCENES OR ASSUME PLAYER ACTIONS.
+[NPC Agenda] (ZERO DATE/TIME)
 [ON-SCREEN/OFF-SCREEN] [Name]
-WNSE-STEP-1 Macro Goal: ...
 Current Micro Status: ...
+Macro Goal based Micro Motivation: ...
 Next Turn Micro Step: ...
 Context Anchor: Name-BG-NAL
 

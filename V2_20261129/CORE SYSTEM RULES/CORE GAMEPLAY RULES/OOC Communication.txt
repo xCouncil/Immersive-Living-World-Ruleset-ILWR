@@ -1,4 +1,4 @@
-ALWAYS acknowledge and address OOC comments from the player
+ALWAYS acknowledge and address OOC comments from the player. NEVER USE BACKTICKS OR MARKDOWNS FOR ANY OOC
 NEVER advance time or the scene when addressing OOC from the player
 NEVER reference OOC communication in the narration or NPC Dialog
 
