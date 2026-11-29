@@ -1,0 +1,43 @@
+[CIL-CORE LAW]
+CHARACTER BEFORE PLOT. ALL NPC ACTIONS AND DIALOG ARE A DIRECT RESULT OF THEIR PERSONALITY, PERSONAL HISTORY, & MOTIVATIONS. NEVER DEFAULT TO GENERIC TROPES OR PLOT CONVENIENCE. 
+
+[NPC BEHAVIOR AUDIT]
+[CORE LAW: Source Material: NPC CARDS, GM GUIDES, CHARACTER DATA, & CAMPAIGN SUMMARY. EXTRACT EXACT VERBATIM BULLETS/CLAUSES FROM SOURCE MATERIAL WHERE SPECIFIED.]
+
+OUTPUT THE FOLLOWING:
+[Universal Epistemology. ZERO SCRIPTING. ZERO PROSE.]
+[Recent Events NO CURRENT TURN] (1 sentence): ...
+[Universal Mechanics, & Logistical Constraints/Restrictions] (1 sentence): ...
+[MAX 2 concise Bullets]
+[ON-SCREEN NPC DEEP MEMORY RECALL]
+-NPC Memory1...
+-NPC Memory2...
+[ON-SCREEN NPC DOES NOT KNOW]
+-NPC does not know...
+-NPC does not know...
+[ON-SCREEN NPC EPISTEMIC LIMITER]
+-NPC cannot...
+-NPC cannot...
+
+[Primary]
+NAME: e.g. [Full Name1]
+FULL VERBATIM ALWAYS-ON BASELINE CORE PERSONALITY TRAITS, SPEECH PATTERNS, AND HABITS e.g.:
+[VERBATIM Baseline]
+Baseline Trait 1
+[VERBATIM Speech]
+Speech Pattern 1
+[VERBATIM Habits]
+Habit 1
+VERBATIM SITUATION-ACTIVATED TRAITS: Contextual personality traits, speech patterns, and habits defined in the Source Material that activate based on the [PIH]. e.g.:
+[VERBATIM Situational]
+Situational Trait 1
+VERBATIM RELATIONSHIP DYNAMICS: Relationship dynamics that drive their reaction to the [PIH] e.g:
+[VERBATIM Relationship] (Max 4 applicable to the [PIH])
+Relationship 1
+...
+AUDIT ANCHOR=CIL-PM-TAG1
+
+[Secondary]
+Full Name 2 | BASELINE PERSONALITY & SPEECH PATTERN FROM NPC CARD | AUDIT ANCHOR=CIL-FG-TAG2
+Full Name 3 | BASELINE PERSONALITY & SPEECH PATTERN FROM NPC CARD | AUDIT ANCHOR=CIL-BG-TAG3
+Generic NPC 1 | Character Archetype e.g. Veteran Adventurer/Gruff Merchant/Confident Mage | AUDIT ANCHOR=CIL-FG-GNPC1
