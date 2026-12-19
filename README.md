@@ -9,11 +9,15 @@ This is a collection of interconnected GM Guides designed to facilitate roleplay
 ## **What is the ILWR?**
 The Immersive Living World QOL Ruleset (ILWR) is a set of guides that aims to achieve the following:
 
-1. **Faithful NPCs**: Portrays recurring characters accurately using their specific baseline personalities, speech quirks, and histories instead of defaulting to generic tropes.
+- Living Breathing world with real consequences and player colliding events (Plot threads and incidents)
 
-2. **Deterministic World**: Simulates a responsive environment where dynamic events, consequences, and proactive background NPC actions actively collide with the player.
+- Faithful NPC portrayals with growing history and evolving personalities (Updates to an NPC card's personalities & Memories are all reflected down to the habits)
 
-3. **Deep Sensory Immersion**: Weaves player inputs smoothly into the prose while focusing strictly on visceral sensations (e.g., the hairs on your neck rise vs. you feel a sense of dread).
+- Respected Player Agency - You control your actions and dialog, the story moves at your pace, the world moves around you but does not railroad 
+
+- True NPC Agency - NPCs that are part of plot threads follow their agenda both on screen and off screen in the amount of time set by your actions and dialog
+
+- Immersive Narration - Deep first person POV for the player, sensory rich prose, NPC internal monologues
 
 ## **Can you Vizualize it for me?**
 ![ILWR_FLOWCHART](ILWR_CORE_FLOWCHART.png)
