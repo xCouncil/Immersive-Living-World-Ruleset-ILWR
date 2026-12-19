@@ -48,15 +48,7 @@ I won't because I'm biased, but if you drop the ruleset into an AI analyst and a
 **Existing Campaigns**: Copy the guides in this repository into your game then enable the `ILWR_Boostrap` and tell the AI DM in OOC to run it and confirm understanding, afterwards you can start playing and disable the bootstrap once confirming it works
 
 ## **How do I know it's working?**
-When the AI generates a response you should see a header indicating the ILWR FRAMEWORK
-
-[ILWR FRAMEWORK: NBE (PIH ->SCTE->CIL->NOH) -> PC -> NE -> WNSE]
-
-Followed by HTML Dropdowns for the NARRATION BLUEPRINT ENGINE [NBE], PROSE CONSTRUCTION [PC] 
-
-Then the actual narration
-
-Finally another HTML drop down for the WORLD AND NPC STATE ENGINE [WNSE]
+You should see HTML Dropdowns for the PROSE CONSTRUCTION PIPELINE [PC] & PROSE LAWS -> Then the actual narration -> Finally another HTML drop down for the WORLD AND NPC STATE ENGINE [WNSE]
 
 ## **How do I get back on track?**
 Easiest way to do it is to check the dropdowns where it's seemingly failing, enable the ILWR_Bootstrap GM Guide then have the AI run it again
@@ -66,17 +58,17 @@ Otherwise you can also point to the AI in OOC specific things it is failing on a
 ## **What models can run it?**
 I haven't tested all of them but so far I have tried:
 
-- MiMo 2.5 Pro (Personal Favorite but it is prone to timeout)
-- MiMo 2.5 (Has tropey long winded responses and is also prone to timeouts but a good free alternative)
+- MiMo 2.6 Pro (Personal Favorite but it is prone to timeout)
+- MiMo 2.6 Flash (Has tropey long winded responses and is also prone to timeouts but a good free alternative)
 - DeepSeek 4.1 Thinking (Starting to like this)
-- Muse 1.2 (Good at first but quality dropped recently)
+- Muse 1.3 (Good at first but quality dropped recently)
 - DeepSeek v4 Pro (DS is an uphill battle though)
 - Minimax M3 (Starting to like this)
-- Gemini 3.7 Flash (3.7 Flash because of its streaming mode allows for massive token outputs)
-- Other Gemini Models (But those have stricter token outputs so it will condense the ILWR to have enough for the prose)
+- Gemini 3.8 Flash 
+- Gemini 4 Neon & Carbon
 
 ## **Can I make my own plot threads / world events?**
-Yes! the **WORLD AND NPC STATE ENGINE [WNSE]** relies on the following source of truth you can maintain: `ILWR - WNSE: OPEN PLOT THREADS & WORLD EVENTS`.
+Yes! the **WORLD AND NPC STATE ENGINE [WNSE]** relies on the following source of truth you can maintain: `ILWR-WNSE-DB: PT & INC`.
 You can fill it with whatever you want then go into OOC and tell the AI that these are the plot threads / world events then have it generate a fresh WNSE based on it
 
 To run a strict arc, structure your plot thread to reference the GM guide for your calendar / narrative arc as the long term objective, then make the milestones the actual sequential beats of your arc:
@@ -85,8 +77,8 @@ To run a strict arc, structure your plot thread to reference the GM guide for yo
 [Plot Thread 3: Council Esports & Academic Split]
 NPC Roster: N/A
 Long Term Objective: Play through GM Guide: CAMPAIGN PHYSICS: ACADEMIC & ESPORT CALENDAR - YEAR 2020 | Win the 2020 D&D World Championships
-Latest Milestone/Conflict: 3/5 Roster Locked — Monday April 6 plan set: Kyle + Mami meet at Nerima main gate 12:15, visit D&D club booth, recruit Lightbane (Life Cleric) and Fortress (Bear Barbarian), 5v5 tryout at 7 PM online
-Next Milestone/Conflict: April 6–11 | Uni: Club Recruitment Week (Shinkan) | D&D: Pre-Season Team Registrations
+Critical Story Developments: 3/5 Roster Locked — Monday April 6 plan set: Kyle + Mami meet at Nerima main gate 12:15, visit D&D club booth, recruit Lightbane (Life Cleric) and Fortress (Bear Barbarian), 5v5 tryout at 7 PM online
+Next Critical Story Event: April 6–11 | Uni: Club Recruitment Week (Shinkan) | D&D: Pre-Season Team Registrations
 ```
 
 :pushpin: **Important**: Set the NPC Roster to **N/A** so there is no forced random NPC generation when not needed.
