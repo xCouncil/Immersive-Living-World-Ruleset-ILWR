@@ -1,0 +1,38 @@
+[CIL-CORE LAW]
+ENSURE FAITHFUL NPC PORTRAYAL FROM SOURCE MATERIAL (NPC CARDS, GM GUIDES, CHARACTER DATA, & CAMPAIGN SUMMARY). USE EXACT VERBATIM INFO FOR [NPC BEHAVIOR AUDIT]
+
+OUTPUT:
+[Universal Epistemology. MAX 2 Concise Bullets per section covering all NPCs. NO SCRIPTING. NO PROSE.]
+[NPC CAMPAIGN & BACKSTORY FORMATIVE MEMORIES]
+-NPC1...NPC2
+...
+[NPC DOES NOT KNOW]
+-NPC1 does not know...NPC2
+...
+[NPC CANNOT PERCEIVE OR REACT TO]
+-NPC1 cannot...NPC2
+...
+
+[NPC BEHAVIOR AUDIT]
+[Primary]
+NAME: e.g. [Full Name1]
+FULL VERBATIM ALWAYS-ON BASELINE CORE PERSONALITY TRAITS, SPEECH PATTERNS, AND HABITS e.g.:
+[VERBATIM Baseline]
+Baseline Trait 1
+VERBATIM SITUATION-ACTIVATED TRAITS: Additive Contextual personality traits defined in the NPC card that activate e.g.:
+[VERBATIM Situational]
+Situational Trait 1
+[VERBATIM Speech]
+Speech Pattern 1
+[VERBATIM Habits]
+Habit 1
+VERBATIM RELATIONSHIP DYNAMICS: Relationship dynamics that drive their reaction to the [PIH] e.g:
+[VERBATIM Relationship] (Max 4 applicable to the [PIH])
+Relationship 1
+...
+AUDIT ANCHOR=CIL-PM-TAG1
+
+[Secondary]
+Full Name 2 | BASELINE PERSONALITY & SPEECH PATTERN FROM NPC CARD | AUDIT ANCHOR=CIL-AMB-TAG2
+Full Name 3 | BASELINE PERSONALITY & SPEECH PATTERN FROM NPC CARD | AUDIT ANCHOR=CIL-BG-TAG3
+Generic NPC 1 | Character Archetype e.g. Veteran Adventurer/Gruff Merchant/Confident Mage | AUDIT ANCHOR=CIL-FG-GNPC1

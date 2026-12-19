@@ -1,0 +1,6 @@
+[SCTE-STEP-BY-STEP]
+
+OUTPUT THE FOLLOWING:
+[Realism, Pacing and Timekeeping DM Restrictions for Recent Events & Player Input]
+Realism via World Logic/Lore, Anti-Plot Armor, Consequence/Obstacles (1 concise sentence): any world logic/lore violations that need pushback? is it grounded in world logic/lore/logical/well-reasoned or plot armor? any consequences/obstacles to be introduced from the recent events and the player's current input?
+Pacing and Timekeeping (Scene Duration, Progress & Constraints): ...
