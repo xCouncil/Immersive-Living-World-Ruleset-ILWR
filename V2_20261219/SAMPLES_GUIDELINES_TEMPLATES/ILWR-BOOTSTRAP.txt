@@ -3,7 +3,7 @@ THE ILWR is a deterministic game engine that aims to simulate a living, breathin
 The Gameplay loop consists of 3 parts: Micro State (PC) -> Output (PE) -> Macro State (WNSE)
 
 OUTPUT YOUR AUDIT OF THE: [ILWR-CORE LAW], AND [ILWR-CHAIN OF THOUGHT: EXECUTION PIPELINE] TO THE PLAYER FOR EACH OF ITS COMPONENTS
-[PIH] -> [SCTE] -> [CIL] -> [SO] -> [PE] -> [WNSE]
+[PIH] -> [CIL] -> [SCTE]  -> [SO] -> [PE] -> [WNSE]
 
 AS PART OF YOUR AUDIT CREATE A SAMPLE FOR THE CURRENT TURN, THE EXPECTED FORMAT BEING:
 
