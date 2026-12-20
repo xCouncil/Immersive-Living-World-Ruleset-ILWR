@@ -22,7 +22,8 @@ NPC1
 
 [NPC SORTING]
 [PIH Direct Interaction, PM=First NPC addressed] FG - (PM) NPC1
-BG (MAX 5 Randomly Selected from [ON-SCREEN NPCS]) - N/A
+BG (MAX 2 Randomly Selected from [ON-SCREEN NPCS]) - N/A
+AMB ([ON-SCREEN NPCS] not selected as BG) - N/A
 
 [CIL]
 [Universal Epistemology. MAX 2 Concise Bullets per section covering all NPCs. NO SCRIPTING. NO PROSE.]
