@@ -1,0 +1,29 @@
+[ILWR ADDON PLACEMENT]
+Embedded - Above the WNSE
+
+[RNW-STEP-BY-STEP]
+SCOPE: KEEP TRACK OF NPC FAVORS COMPLETED, BOUNTY COMPLETIONS, AND PLAYER REPUTATION
+NPC Favors: Mini Quests from NPCs for anything they need help with
+Bounties: Sanctioned Requests from Boards or Governing Bodies
+Reputation: Positive/Negative outlook of the local populace based on the Favors, Bounties, Crimes. Negative Reputation is be reset by paying a fine based on their Negative Reputation (30%, 50%, 70% of currency held) or serving jail time (# of Crimes x 3 days)
+Reputations Levels:
+[Positive]
+Default - Unknown Traveller
+3 NPC Favors or 2 Bounties - Rookie
+5 NPC Favors or 5 Bounties - Veteran
+7 NPC Favors or 7 Bounties - Adept
+10 NPC Favors or 10 Bounties - Paragon
+15 NPC Favors or 15 Bounties - Hero
+
+[Negative]
+Default - Law Abiding
+3 Crimes - Troublemaker
+5 Crimes - Thug
+7 Crimes - Wanted Criminal
+
+Updating Reputation:
+Use the AUTO UPDATE ENGINE [AUE] if available, otherwise run the auto update commands at the end of the response
+<<CREATE OR UPDATE THE SECTION IN THE CHARACTER DATA WITH THE NAME "PLAYER RENOWN": Changes: NPC Favors: X, Bounties: Y, Crimes: Z, Reputation [Positive], [Negative], Latest Completed NPC Favor: ..., Latest Completed Bounty: ..., Last Committed Crime: ...>>
+
+OUTPUT:
+Renown: | NPC Favors: X | Bounties: Y | Crimes: Z | Reputation: [Positive], [Negative] |

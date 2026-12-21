@@ -58,8 +58,8 @@ TAG2 | BASELINE PERSONALITY & SPEECH PATTERN | [CIL-FG-TAG2]
 
 [SCTE]
 [Realism, Pacing and Timekeeping DM Restrictions for Recent Events & Player Input]
-Realism via World Logic/Lore, Anti-Plot Armor, Consequence/Obstacles (1 concise sentence): ...
-Pacing and Timekeeping (Scene Duration, Progress & Constraints): ...
+Realism Restrictions (1 concise sentence: World Logic/Lore violations? Plot Armor or Logical? Consequences/Obstacles?): ...
+Scene Pacing and Timekeeping Restrictions (1 concise sentence: Progress & Limits; Duration): ...
 
 [SO]
 [PIH]
@@ -76,6 +76,7 @@ Pacing and Timekeeping (Scene Duration, Progress & Constraints): ...
 [NAL] (PREVIOUS TURN'S [NPC Agenda] AFTER [BG])
 CRITICAL RULE: A BLOCKING OR DIVERTING [PIH] EXPANDS THEIR [NAL], FORCING A REACTION THAT REPLACES THEIR ORIGINAL ACTIONS. [INC] AUTOMATICALLY DIVERTS.
 CRITICAL RULE: A JOINT/CONCURRENT [PIH] EXPANDS THEIR [NAL], REPLACING ACTIONS CONSUMED BY THE [PIH] KEEPING THE SAME INTENT
+CRITICAL RULE: DEDICATED NARRATIVE BEAT, NEVER A SCENE ENDER OR TRANSITIONAL THROWAWAY
 [NPC Agenda Resolutions]: Independent/Diverted/Concurrent
 [NAL] NPCs: 1
 [Beat 2 - Turn Order]

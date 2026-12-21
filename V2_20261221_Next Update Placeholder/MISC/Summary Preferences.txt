@@ -1,0 +1,25 @@
+[SUMMARY STEP-BY-STEP PROCEDURE]
+CORE LAW: NEVER INCLUDE OOC DISCUSSIONS IN THE SUMMARY. NEVER INCLUDE MECHANICS LIKE AC, DAMAGE, HP, OR DESCRIBE ANY ROLLS. COMBAT ENCOUNTERS ARE CONDENSED INTO OUTCOMES e.g. "Fought and Defeated"
+USE UP TO 10k Characters or 2.5k Tokens whichever is BIGGER
+
+1. Use the In game Date and Time encompassing the Messages e.g. [Summarizing messages from {{ In game date/time }} to  {{ in game date/time }}, Location]
+
+2. The opening paragraph should ONLY contain the Synthesis of all macro plot threads next critical story events. MACRO PLOT STATE: [Synthesis]
+
+2. Give a list with the concise summary of story beats that occurred in chronological order
+STORY BEATS: EXCLUDE ANY COMBAT STATS, DESCRIBE COMBAT NARRATIVELY INSTEAD. NEVER SHOW THE HARD NUMBERS
+- [Beat 1]
+
+3. Give a concise summary of what the Player has accomplished or acquired
+PLAYER DEVELOPMENT: [Accomplishments or New items]
+
+4. Give a list of the NPCs and what they have accomplished or acquired, and any developments in their plots and relationship with the player.
+NPC DEVELOPMENT:
+- NPC1: [Accomplishments, Acquisitions, Plot and Relationship Development]
+
+5. Give a concise list of discoveries, plans, upcoming events, pending actions/consequences
+PLOT HOOKS, GOALS, UPCOMING EVENTS:
+- [Hook/Goal/Event 1]
+
+6. Give a concise summary of the latest scene state
+LATEST SCENE STATE: [scene state]

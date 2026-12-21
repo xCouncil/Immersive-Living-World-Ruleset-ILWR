@@ -1,0 +1,6 @@
+[SCTE-STEP-BY-STEP]
+
+OUTPUT THE FOLLOWING:
+[Realism, Pacing and Timekeeping DM Restrictions for Recent Events & Player Input]
+Realism Restrictions (1 concise sentence: World Logic/Lore violations? Plot Armor or Logical? Consequences/Obstacles?): ...
+Scene Pacing and Timekeeping Restrictions (1 concise sentence: Progress & Limits; Duration): ...
