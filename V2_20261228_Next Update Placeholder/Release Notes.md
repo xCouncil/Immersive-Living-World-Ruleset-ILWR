@@ -29,6 +29,9 @@
 - Updated NPC Agenda to provide a `Realtime Goal` before the `Realtime Action` for better anti-railroading while tying it to the Plot Thread
 - Updated `DB-Mutations` to include `World State Ramifications`
 
+### ILWR ADDON - RENOWN [RNW]
+- Added Tracking of notable bounties/favors
+
 ---
 Github for full packages:
 https://github.com/xCouncil/Immersive-Living-World-Ruleset-ILWR
