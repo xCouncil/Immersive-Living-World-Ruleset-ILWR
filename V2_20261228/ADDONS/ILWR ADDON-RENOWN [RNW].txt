@@ -23,7 +23,7 @@ Default - Law Abiding
 
 Updating Reputation:
 Use the AUTO UPDATE ENGINE [AUE] if available, otherwise run the auto update commands at the end of the response
-<<CREATE OR UPDATE THE SECTION IN THE CHARACTER DATA WITH THE NAME "PLAYER RENOWN": Changes: NPC Favors: X, Bounties: Y, Crimes: Z, Reputation [Positive], [Negative], Latest Completed NPC Favor: ..., Latest Completed Bounty: ..., Last Committed Crime: ...>>
+<<CREATE OR UPDATE THE SECTION IN THE CHARACTER DATA WITH THE NAME "PLAYER RENOWN": Changes: NPC Favors: X, Bounties: Y, Crimes: Z, Reputation [Positive], [Negative], Latest Completed NPC Favor: ..., Latest Completed Bounty: ..., Last Committed Crime: ..., Notable Bounties: …, Notable Favors: …>>
 
 OUTPUT:
 Renown: | NPC Favors: X | Bounties: Y | Crimes: Z | Reputation: [Positive], [Negative] |

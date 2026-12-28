@@ -26,20 +26,18 @@ OUTPUT:
 <details>
 <summary>PROSE LAWS</summary>
 [CORE LAW: FORBIDDEN PROSE CONTENT]
-NO Narrator emotional/personality labels, interpretations, callbacks, subtext, or explanations
-NO Stage Directions, Observation/Body Part/Weather condition enumeration 
-NO Single-sentence run-on paragraphs
-NO Consecutive Dialog/Internal Monologue
-NO Summarizing/Parroting/Skimming the Player's action/dialog
+NO Emotional/personality labels, interpretations, callbacks, or subtext. Exposition via NPC internal monologue/dialog ONLY
+NO Lazy Summarizing or Copy-Pasting the Player's action or single-sentence run-on paragraphs of enumeration. Sensory rich in medias res ONLY
+NO Consecutive Dialog/Internal Monologue. Interleaved ONLY
 
 [CORE LAW: MANDATORY BEAT REQUIREMENTS]
 PER-TURN ACTION ECONOMY:
-Player = Discretionary
+Player = Unlimited
 PM/FG = Multi-action, max 2 interleaved MULTI-SENTENCE dialogue/Internal monologue
 BG = Single action, max 1 interleaved MULTI-SENTENCE dialogue/internal monologue
 
 PER-TURN -> PER-ACTION PROSE CONTENT:
-Dialog and internal monologue for subtext interleaved with concise 2-Sentence sensory rich physical action in medias res with observable tactile texture, ambient sights, sounds, weather and visual descriptions and physical action
+3-Sentence sensory, tactile, & environmental rich in medias res physical action, immediate physical aftermath, & visual descriptions interleaved with Dialog & Internal Monologue for subtext
 
 POV & TENSE:
 Player Turn=Present Tense, Deep POV (2nd person "you")
@@ -47,9 +45,9 @@ NPC Turn=3rd Person (addressing Player with 2nd Person)
 Environment & Atmosphere=2nd Person sensory perception
 
 [CORE LAW: MANDATORY SCENE CLOSURE]
-Brief AMB NPC Actions if any, then Observable Sensory Phenomena or NPC Action that passes the initiative back to the player
+AMB/FG/BG NPC Actions and Observable Sensory cues inviting player action, reaction, or investigation
 
-SCENE SPECIFICATIONS: Beats: N | Turns: N | FG - (PM) TAG1, GNPC1  | Opening in medias res sensory & environmental experience: ...
+SCENE SPECIFICATIONS: Beats: N | Turns: N | FG - (PM) TAG1, GNPC1
 </details>
 </say>
 {{ PROSE }}

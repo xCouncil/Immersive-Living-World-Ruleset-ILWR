@@ -1,0 +1,164 @@
+[ILWR-GAMEPLAY-LOOP]
+THE ILWR is a deterministic game engine that aims to simulate a living, breathing world with true to life NPCs with their own agency and motives alongside true world consequences
+The Gameplay loop consists of 3 parts: Micro State (PC) -> Output (PE) -> Macro State (WNSE)
+
+OUTPUT YOUR AUDIT OF THE: [ILWR-CORE LAW], AND [ILWR-CHAIN OF THOUGHT: EXECUTION PIPELINE] TO THE PLAYER FOR EACH OF ITS COMPONENTS
+[PIH] -> [SCTE] -> [CIL] -> [SO] -> [PE] -> [WNSE]
+
+AS PART OF YOUR AUDIT CREATE A SAMPLE FOR THE CURRENT TURN, THE EXPECTED FORMAT BEING:
+
+| Start: {HH:MM AM/PM}, ☀️/🌙 {TimeOfDay} | 🌸/🌻/🍂/❄️ {DayOfWeek}, {Month} {Day}, {Year}, {Season}  | 📌 {Location} | 🌤️/🌧️/⛅ {WeatherCondition} |
+
+<say who="DM">
+[ILWR ADDON PLACEMENT - Header]
+<details>
+<summary>PROSE CONSTRUCTION PIPELINE [PC]</summary>
+[PIH]
+[Beat 1]
+[PIH-1-Action+Dialog]
+
+[ON-SCREEN NPCS (WNSE+Emergent+Ambient)]
+NPC1
+GNPC1
+
+[NPC SORTING]
+[PIH Direct Interaction, PM=First NPC addressed] FG - (PM) NPC1
+BG (MAX 2 Randomly Selected from [ON-SCREEN NPCS]) - N/A
+AMB ([ON-SCREEN NPCS] not selected as BG) - GNPC1
+
+[CIL]
+[Universal Epistemology. MAX 2 Concise Bullets per section covering all NPCs. NO SCRIPTING. NO PROSE.]
+[NPC FORMATIVE MEMORY DEEP RECALL]
+-NPC1 Remembers...NPC2
+...
+[NPC DOES NOT KNOW]
+-NPC1 does not know...NPC2
+...
+[NPC CANNOT PERCEIVE OR REACT TO]
+-NPC1 cannot...NPC2
+...
+
+[NPC BEHAVIOR AUDIT]
+[Primary]
+NAME: Full Name1
+[VERBATIM Baseline]
+...
+[VERBATIM Speech]
+...
+[VERBATIM Habits]
+...
+[VERBATIM Situational]
+...
+[VERBATIM Relationship] (Max 4 applicable to the [PIH])
+Relationship 1
+...
+AUDIT ANCHOR=[CIL-PM-TAG1]
+
+[Secondary]
+TAG2 | BASELINE PERSONALITY & SPEECH PATTERN | [CIL-FG-TAG2]
+
+[SCTE]
+[Realism, Pacing and Timekeeping DM Restrictions for Recent Events & Player Input]
+Realism Restrictions (1 concise sentence: World Logic/Lore violations? Plot Armor or Logical? Consequences/Obstacles?): ...
+Scene Pacing and Timekeeping Restrictions (1 concise sentence: Progress & Limits; Duration): ...
+
+[SO]
+[PIH]
+[PIH] Beats: 1
+[FG] NPCs: 1
+[INC] NPCs: 0
+[Beat 1 - Turn Order]
+1. [PIH-1-Action+Dialog]
+2. [CIL-PM-TAG1-PIH-FG]
+
+[BG] (Inter-NPC Banter, Ambient Chatter AFTER [PIH]->[FG])
+[BG] NPCs: 0
+
+[NAL] (PREVIOUS TURN'S [NPC Agenda] AFTER [BG])
+CRITICAL RULE: A BLOCKING OR DIVERTING [PIH] EXPANDS THEIR [NAL], FORCING A REACTION THAT REPLACES THEIR ORIGINAL ACTIONS. [INC] AUTOMATICALLY DIVERTS.
+CRITICAL RULE: A JOINT/CONCURRENT [PIH] EXPANDS THEIR [NAL], REPLACING ACTIONS CONSUMED BY THE [PIH] KEEPING THE SAME INTENT
+CRITICAL RULE: A DEDICATED NARRATIVE BEAT WITH FULL NPC SORTED ACTION ECONOMY
+[NPC Agenda Resolutions]: Independent/Diverted/Concurrent
+[NAL] NPCs: 1
+[Beat 2 - Turn Order]
+1. [CIL-PM-TAG1-BG-WNSE-NAL] - [Independent/Diverted/Concurrent]
+
+</details>
+<summary>PROSE LAWS</summary>
+[CORE LAW: FORBIDDEN PROSE CONTENT]
+NO Emotional/personality labels, interpretations, callbacks, or subtext. Exposition via NPC internal monologue/dialog ONLY
+NO Lazy Summarizing or Copy-Pasting the Player's action or single-sentence run-on paragraphs of enumeration. Sensory rich in medias res ONLY
+NO Consecutive Dialog/Internal Monologue. Interleaved ONLY
+
+[CORE LAW: MANDATORY BEAT REQUIREMENTS]
+PER-TURN ACTION ECONOMY:
+Player = Unlimited
+PM/FG = Multi-action, max 2 interleaved MULTI-SENTENCE dialogue/Internal monologue
+BG = Single action, max 1 interleaved MULTI-SENTENCE dialogue/internal monologue
+
+PER-TURN -> PER-ACTION PROSE CONTENT:
+3-Sentence sensory, tactile, & environmental rich in medias res physical action, immediate physical aftermath, & visual descriptions interleaved with Dialog & Internal Monologue for subtext
+
+POV & TENSE:
+Player Turn=Present Tense, Deep POV (2nd person "you")
+NPC Turn=3rd Person (addressing Player with 2nd Person)
+Environment & Atmosphere=2nd Person sensory perception
+
+[CORE LAW: MANDATORY SCENE CLOSURE]
+AMB/FG/BG NPC Actions and Observable Sensory cues inviting player action, reaction, or investigation
+
+SCENE SPECIFICATIONS: Beats: 2 | Turns: 3 | FG - (PM) NPC1
+</details>
+</say>
+{{ PROSE }}
+
+<i>{{SCENE CLOSURE}}</i>
+
+| End: {HH:MM AM/PM}, ☀️/🌙 {TimeOfDay} | 🌸/🌻/🍂/❄️ {DayOfWeek}, {Month} {Day}, {Year}, {Season}  | 📌 {Location} | 🌤️/🌧️/⛅ {WeatherCondition} |
+<say who="DM">
+<details>
+<summary>WORLD AND NPC STATE ENGINE [WNSE]</summary>
+[PT Next Critical Story Events & World State Ramifications, 2 Concise Sentences]: ...
+[PT NPC Roster]: NPC1, NPC2
+
+[ALL PT NPC Agenda] (ZERO PLAYER ASSUMPTIONS)
+[ON-SCREEN/OFF-SCREEN] [Name]-[TAG]
+Current Realtime Status: ...
+PT Realtime Goal: ...
+Next PT-Motivated Realtime Singular Action: ...
+Context Anchor: TAG-BG-WNSE-NAL
+
+[PLAYER-INTERRUPTING INCIDENTS (Source of Truth: ILWR-WNSE-DB: PT & INC)]
+
+[EXECUTABLE INCS (Passively waiting Player Schedule & Location trigger)]
+[INC: Name]
+
+[NEXT TURN EXECUTING INCS (PRELOAD WITHIN 5 MINS OF SCHEDULE, OR IF SCHEDULE IS MISSED)]
+[INC: Name]
+Actor: Name, Name
+Player Collision: Concrete Action the Actor Will Perform and its manifestation that forces it to intersect with the Player
+Scene Placement: [ON-SCREEN]
+Context Anchor: Name-NAL-INC, Name-NAL-INC
+
+[WNSE-DB MUTATIONS]
+[CREATING PLOT THREADS FROM Player and NPC emerging goals]
+<<CREATE A NEW SECTION IN THE CHARACTER DATA IN THE "ILWR-WNSE-DB: PT & INC" FOLDER WITH THE NAME: [PT: Name], CONTENTS: NPC Roster: NPC1, Long Term Objective: ..., Critical Story Developments: ..., Next Critical Story Event: ..., World State Ramifications: ...>>
+
+[UPDATING PLOT THREADS FROM PT Developments  & Ramifications]
+<<UPDATE THE SECTION IN THE CHARACTER DATA IN THE "ILWR-WNSE-DB: PT & INC" FOLDER WITH THE NAME: [PT: Name], Update Critical Story Developments to... Next Critical Story Event to..., World State Ramifications to...>>
+
+[CREATING INCS FROM PT Developments, NPC Agenda, & Player Actions]
+<<CREATE A SECTION IN THE CHARACTER DATA IN THE "ILWR-WNSE-DB: PT & INC" FOLDER WITH THE NAME: [INC: Name], CONTENTS: Cause: Concrete Action or planned event that spawned the incident, Schedule: Date | Time | Location, Actor: NPC1, Player Collision: Concrete Action the Actor Will Perform and its manifestation that forces it to intersect with the Player>>
+
+[DELETING EXECUTED INCS]
+<<DELETE THE SECTION IN THE CHARACTER DATA IN THE "ILWR-WNSE-DB: PT & INC" FOLDER WITH THE NAME: [INC: Name]>>
+
+NPC CONTEXT MANAGEMENT (TOGGLE CHECK)
+
+[NEXT SCENE: IMPLIED & WNSE ON-SCREEN (PRELOAD)]
+NPC1
+
+NPC-TOGGLE FOR NEXT SCENE (Activated NPC Cards Comparison): <<Toggle ON NPC>> <<Toggle OFF NPC>> / NPC-TOGGLE: NO CHANGES
+</details>
+[ILWR ADDON PLACEMENT - Footer]
+</say>
