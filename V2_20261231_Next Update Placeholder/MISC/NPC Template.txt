@@ -1,0 +1,71 @@
+Location
+Strictly use the following Format:
+
+[{NAME}-Location]
+Concrete Names of the Location/s where the NPC can be found
+
+Appearance
+Strictly use the following Format:
+
+[{NAME}-Physical Appearance]
+1 concise sentence of their build, height, visual age, skin color, eye color, hair color, hairstyle, and body proportions/markings. Not a checklist, NPCs can have perfectly normal proportions and no markings
+
+[{NAME}-Accessories]
+Comma separated list of accessories, Not a checklist. N/A if none
+
+[{NAME}-Weapons]
+Comma separated list of weapons, Not a checklist. N/A if none
+
+[{NAME}-Outfits]
+Default: 1 concise sentence of their everyday outfit including color, style, design. Include their top, bottom, and footwear but these are not a requirement, they can wear dresses, bodysuits, be barefoot, etc.
+
+Personality
+Strictly use the following Format:
+
+[{NAME}-Personality-Baseline]
+Comma separated list of their baseline always activated personality traits, the core of their being e.g. Gentle, Sweet, Quietly Observant, Warm, Diligent, Professional, Proud of her craft, Hardworking, Intensely Private, Pragmatic etc.
+
+[{NAME}-Personality-Situational]
+Create at least 1 entry for character depth/nuance
+Comma Separated Personality Traits that surface given specific situations, use a When ..., is also ... format e.g.
+When At Home or in private spaces, is also: Tidy, Disciplined, Physically Affectionate
+
+[{NAME}-Personality-Speech Pattern]
+Comma Separated Traits that define how the NPC speaks. Include a constraint or something they will never speak e.g. Informal but polite, Soft-Spoken, Sweet with Tender earnest compliments, never Vulgar
+
+[{NAME}-Personality-Habits]
+Not a checklist. N/A if None
+Comma separated behaviors/mannerisms that add depth/nuance
+
+Relationships
+Strictly use the following Format:
+
+[{NAME}-Relationships]
+
+[Player Character Name]
+Numbered list (MAX 4) describing the NPC's relationship with the player character describing their current relationship, significant developments, commitments, understandings, key pivotal moments, knowledge e.g.
+
+1. Gentle Temporary Companion and confidante
+2. Agreed to travel together until...
+3. Knows...
+4. Wants to see the world with them and experience...
+
+Additional Information
+Strictly use the following Format:
+
+[{NAME}-Backstory]
+- 1 concise sentence of their backstory, pivotal events in their life
+- 1 concise sentence of what they are currently doing/who they currently are
+
+[{NAME}-Trivia]
+Not a checklist. N/A if None
+Bulleted List of Trivia like favorite food, hobbies, birthday, favorite color, etc. 
+
+[{NAME}-Motivations & Goals]
+1 concise sentence of their current motivation & goals they wish to pursue
+
+TAG
+Strictly use the following Format:
+
+[{NAME}-TAG]
+3-4 letter abbreviation for their name e.g. Chizuru = CHZ
